@@ -1,0 +1,19 @@
+[project]
+name = "helpdesk-ticket-api"
+version = "1.0.0"
+description = "API de central de atendimento de TI (helpdesk) com FastAPI, PostgreSQL e JWT"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Lucas Mesquita" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# B008 (chamada de funcao em default de argumento) e o padrao idiomatico do
+# FastAPI para Depends(...) -- nao e um bug, entao e desabilitado aqui, como
+# em qualquer projeto FastAPI real com ruff.
+lint.ignore = ["B008"]
