@@ -180,3 +180,10 @@ helpdesk-ticket-api/
 ## Autor
 
 Lucas Mesquita - [GitHub](https://github.com/lcsmqt)
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
