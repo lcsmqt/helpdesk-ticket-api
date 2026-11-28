@@ -184,6 +184,7 @@ Lucas Mesquita - [GitHub](https://github.com/lcsmqt)
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — fix: script de atualização do README e branches do workflow
 - `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
 - `2026-09-18` — Primeiro commit: API REST de gestao de chamados (helpdesk)
 <!-- UPDATES:END -->
